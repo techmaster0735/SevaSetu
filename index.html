@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SevaSetu - Bridging Communities for Social Good</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Welcome Page -->
+    <div id="welcome-page" class="welcome-page">
+        <div class="welcome-container">
+            <div class="logo">
+                <i class="fas fa-hands-helping"></i>
+                <h1>SevaSetu</h1>
+            </div>
+            <h2>Welcome to SevaSetu</h2>
+            <p>Bridging communities for social good</p>
+            <button class="get-started-btn" onclick="showHomepage()">
+                <i class="fas fa-arrow-right"></i>
+                Get Started
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Homepage -->
+    <div id="homepage" class="homepage hidden">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>SevaSetu</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#awareness">Awareness</a></li>
+                    <li><a href="#leaderboard">Leaderboard</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#" onclick="showDashboard()">Dashboard</a></li>
+                    <li><a href="#" onclick="showAdminPanel()">Admin</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Connect. Serve. Transform.</h1>
+                <p>SevaSetu bridges the gap between NGOs, volunteers, and citizens to create meaningful social impact across communities.</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="showJoinForm()">Join as Volunteer</button>
+                    <button class="btn btn-secondary" onclick="showNGOForm()">Register NGO</button>
+                    <button class="btn btn-outline" onclick="showDashboard()">Explore Dashboard</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-users"></i>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-user-friends"></i>
+                        <h3>2,500+</h3>
+                        <p>Active Volunteers</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-building"></i>
+                        <h3>150+</h3>
+                        <p>Partner NGOs</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-project-diagram"></i>
+                        <h3>500+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-heart"></i>
+                        <h3>10,000+</h3>
+                        <p>Lives Impacted</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About SevaSetu</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>What SevaSetu Does</h3>
+                        <p>SevaSetu serves as a digital bridge connecting NGOs, volunteers, and citizens to create a unified platform for social good. We facilitate meaningful connections that drive real change in communities.</p>
+                        
+                        <h3>Why It Matters</h3>
+                        <p>In today's world, countless individuals want to contribute to society, and numerous NGOs need support. SevaSetu eliminates the barriers between willing hearts and worthy causes, making social impact accessible to everyone.</p>
+                        
+                        <div class="features">
+                            <div class="feature">
+                                <i class="fas fa-link"></i>
+                                <span>Connect volunteers with NGOs</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-tasks"></i>
+                                <span>Manage projects efficiently</span>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Track social impact</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Awareness Section -->
+        <section id="awareness" class="awareness">
+            <div class="container">
+                <h2>Awareness & Campaigns</h2>
+                <div class="awareness-grid">
+                    <div class="awareness-card">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <h3>Education for All</h3>
+                        <p>Supporting literacy programs and educational initiatives across underserved communities.</p>
+                        <button class="btn btn-small">Learn More</button>
+                    </div>
+                    <div class="awareness-card">
+                        <div class="card-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>Environmental Conservation</h3>
+                        <p>Join tree plantation drives and environmental cleanup campaigns in your area.</p>
+                        <button class="btn btn-small">Get Involved</button>
+                    </div>
+                    <div class="awareness-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Healthcare Access</h3>
+                        <p>Supporting medical camps and healthcare awareness programs for rural communities.</p>
+                        <button class="btn btn-small">Volunteer</button>
+                    </div>
+                    <div class="awareness-card">
+                        <div class="card-icon">
+                            <i class="fas fa-utensils"></i>
+                        </div>
+                        <h3>Food Security</h3>
+                        <p>Help distribute meals and support nutrition programs for those in need.</p>
+                        <button class="btn btn-small">Contribute</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Register</h3>
+                            <p>Sign up as a volunteer or register your NGO on our platform</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Connect</h3>
+                            <p>Browse opportunities and connect with causes that match your interests</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Serve</h3>
+                            <p>Participate in projects and make a real difference in your community</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboard Section -->
+        <section id="leaderboard" class="leaderboard">
+            <div class="container">
+                <h2>Top Contributors</h2>
+                <div class="leaderboard-content">
+                    <div class="badges">
+                        <div class="badge gold">
+                            <i class="fas fa-medal"></i>
+                            <h3>Gold</h3>
+                            <p>500+ Hours</p>
+                        </div>
+                        <div class="badge silver">
+                            <i class="fas fa-medal"></i>
+                            <h3>Silver</h3>
+                            <p>200+ Hours</p>
+                        </div>
+                        <div class="badge bronze">
+                            <i class="fas fa-medal"></i>
+                            <h3>Bronze</h3>
+                            <p>50+ Hours</p>
+                        </div>
+                    </div>
+                    <div class="top-contributors">
+                        <div class="contributor">
+                            <div class="rank">1</div>
+                            <div class="info">
+                                <h4>Priya Sharma</h4>
+                                <p>750 hours • Education Volunteer</p>
+                            </div>
+                            <div class="points">2,250 pts</div>
+                        </div>
+                        <div class="contributor">
+                            <div class="rank">2</div>
+                            <div class="info">
+                                <h4>Rahul Kumar</h4>
+                                <p>680 hours • Environmental Activist</p>
+                            </div>
+                            <div class="points">2,040 pts</div>
+                        </div>
+                        <div class="contributor">
+                            <div class="rank">3</div>
+                            <div class="info">
+                                <h4>Anita Desai</h4>
+                                <p>520 hours • Healthcare Volunteer</p>
+                            </div>
+                            <div class="points">1,560 pts</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Join Our Community</h2>
+                <div class="contact-content">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                    <div class="contact-options">
+                        <h3>Get Started Today</h3>
+                        <div class="option-buttons">
+                            <button class="btn btn-outline" onclick="showVolunteerForm()">
+                                <i class="fas fa-user-plus"></i>
+                                Volunteer Sign-up
+                            </button>
+                            <button class="btn btn-outline" onclick="showNGOForm()">
+                                <i class="fas fa-building"></i>
+                                NGO Registration
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <div class="footer-logo">
+                            <i class="fas fa-hands-helping"></i>
+                            <span>SevaSetu</span>
+                        </div>
+                        <p>Bridging communities for social good</p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#awareness">Campaigns</a></li>
+                            <li><a href="#leaderboard">Leaderboard</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>For Volunteers</h4>
+                        <ul>
+                            <li><a href="#" onclick="showVolunteerForm()">Sign Up</a></li>
+                            <li><a href="#" onclick="showDashboard()">Dashboard</a></li>
+                            <li><a href="#">Find Projects</a></li>
+                            <li><a href="#">Guidelines</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-section">
+                        <h4>For NGOs</h4>
+                        <ul>
+                            <li><a href="#" onclick="showNGOForm()">Register</a></li>
+                            <li><a href="#">Post Projects</a></li>
+                            <li><a href="#">Resources</a></li>
+                            <li><a href="#">Support</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2024 SevaSetu. All rights reserved. | Privacy Policy | Terms of Service</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Dashboard -->
+    <div id="dashboard" class="dashboard hidden">
+        <div class="dashboard-header">
+            <h1>Volunteer Dashboard</h1>
+            <button class="btn btn-outline" onclick="showHomepage()">Back to Home</button>
+        </div>
+        
+        <div class="dashboard-content">
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <h3>12</h3>
+                    <p>Pending Tasks</p>
+                </div>
+                <div class="stat-card">
+                    <h3>45</h3>
+                    <p>Completed Tasks</p>
+                </div>
+                <div class="stat-card">
+                    <h3>180</h3>
+                    <p>Hours Volunteered</p>
+                </div>
+                <div class="stat-card">
+                    <h3>540</h3>
+                    <p>Points Earned</p>
+                </div>
+            </div>
+
+            <div class="dashboard-sections">
+                <div class="section">
+                    <h2>Pending Tasks</h2>
+                    <div class="task-list">
+                        <div class="task-item">
+                            <h4>Tree Plantation Drive</h4>
+                            <p>Green Earth NGO • Due: Dec 15, 2024</p>
+                            <span class="status pending">Pending</span>
+                        </div>
+                        <div class="task-item">
+                            <h4>Food Distribution</h4>
+                            <p>Helping Hands • Due: Dec 12, 2024</p>
+                            <span class="status pending">Pending</span>
+                        </div>
+                        <div class="task-item">
+                            <h4>Teaching Session</h4>
+                            <p>Education First • Due: Dec 18, 2024</p>
+                            <span class="status pending">Pending</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Recent Completed Tasks</h2>
+                    <div class="task-list">
+                        <div class="task-item">
+                            <h4>Medical Camp Setup</h4>
+                            <p>Health for All • Completed: Dec 8, 2024</p>
+                            <span class="status completed">Completed</span>
+                        </div>
+                        <div class="task-item">
+                            <h4>Book Distribution</h4>
+                            <p>Read & Grow • Completed: Dec 5, 2024</p>
+                            <span class="status completed">Completed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div id="admin-panel" class="admin-panel hidden">
+        <div class="admin-header">
+            <h1>Admin Panel</h1>
+            <button class="btn btn-outline" onclick="showHomepage()">Back to Home</button>
+        </div>
+        
+        <div class="admin-content">
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <h3>2,500</h3>
+                    <p>Total Volunteers</p>
+                </div>
+                <div class="stat-card">
+                    <h3>150</h3>
+                    <p>Registered NGOs</p>
+                </div>
+                <div class="stat-card">
+                    <h3>25</h3>
+                    <p>Pending Approvals</p>
+                </div>
+                <div class="stat-card">
+                    <h3>500</h3>
+                    <p>Active Projects</p>
+                </div>
+            </div>
+
+            <div class="admin-sections">
+                <div class="section">
+                    <h2>Pending Approvals</h2>
+                    <div class="approval-list">
+                        <div class="approval-item">
+                            <h4>Clean Water Initiative</h4>
+                            <p>Submitted by: Water for Life NGO</p>
+                            <div class="approval-actions">
+                                <button class="btn btn-small btn-success">Approve</button>
+                                <button class="btn btn-small btn-danger">Reject</button>
+                            </div>
+                        </div>
+                        <div class="approval-item">
+                            <h4>Digital Literacy Program</h4>
+                            <p>Submitted by: Tech Education Foundation</p>
+                            <div class="approval-actions">
+                                <button class="btn btn-small btn-success">Approve</button>
+                                <button class="btn btn-small btn-danger">Reject</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Analytics Overview</h2>
+                    <div class="analytics">
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-bar"></i>
+                            <p>Volunteer Engagement Trends</p>
+                        </div>
+                        <div class="chart-placeholder">
+                            <i class="fas fa-chart-pie"></i>
+                            <p>Project Categories Distribution</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div id="volunteer-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('volunteer-modal')">&times;</span>
+            <h2>Volunteer Registration</h2>
+            <form>
+                <div class="form-group">
+                    <label for="vol-name">Full Name</label>
+                    <input type="text" id="vol-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="vol-email">Email</label>
+                    <input type="email" id="vol-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="vol-phone">Phone</label>
+                    <input type="tel" id="vol-phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="vol-interests">Areas of Interest</label>
+                    <select id="vol-interests" multiple>
+                        <option value="education">Education</option>
+                        <option value="environment">Environment</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="food">Food Security</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Register as Volunteer</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="ngo-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('ngo-modal')">&times;</span>
+            <h2>NGO Registration</h2>
+            <form>
+                <div class="form-group">
+                    <label for="ngo-name">Organization Name</label>
+                    <input type="text" id="ngo-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="ngo-email">Contact Email</label>
+                    <input type="email" id="ngo-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="ngo-phone">Phone Number</label>
+                    <input type="tel" id="ngo-phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="ngo-description">Organization Description</label>
+                    <textarea id="ngo-description" rows="4" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="ngo-focus">Focus Areas</label>
+                    <select id="ngo-focus" multiple>
+                        <option value="education">Education</option>
+                        <option value="environment">Environment</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="food">Food Security</option>
+                        <option value="women">Women Empowerment</option>
+                        <option value="children">Child Welfare</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary">Register NGO</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
